@@ -1,29 +1,51 @@
-# AG Studio — Updated four-page starter website
+# AG Studio
 
-Extract this folder and open `index.html` in Chrome or another modern browser. No build tools or server required for the demo. All pages are independent HTML documents, not hash-based routes. For public hosting, upload the entire folder intact.
+A responsive four-page interior design website for AG Studio. The site presents a home page, project portfolio, studio services, and contact enquiry form using plain HTML, CSS and JavaScript.
 
-## Edit the website
-- `index.html`: Home, split text/photo layout, short introduction, three design values and a final enquiry call to action.
-- `projects.html`: Portfolio, four cards and editable project descriptions/specifications in the card data attributes.
-- `services.html`: Studio, three core services and four-step process.
-- `contact.html`: Enquiry form and a responsive Google Maps embed, with all phone/email/hours in the footer.
-- `styles.css`: Shared typography, layout, colours and responsive styles. Palette variables appear at the top.
-- `script.js`: Shared navigation, image handling, portfolio filters/gallery and form/contact interactions.
-- `config.js`: Approved contact details and optional real form endpoint. Leave demoMode true for a fictional outreach demo.
-- `assets/logo.svg`: Original AG monogram.
+## Preview
 
-The same small header/footer markup is present in every HTML file so every page works directly from disk. Edit each copy if changing the footer or navigation structure. City and contact values are configurable centrally. The contact form validates but deliberately does not transmit or store sample personal data. In real mode it can POST JSON to your configured HTTPS endpoint; the backend is not included. WhatsApp opens a prefilled chat only with an approved number in real mode. No fictitious credentials, testimonials or real client results are represented.
+Open `index.html` directly in a modern browser. A build process or local server is not required.
 
-## Map configuration
-The Contact page embeds a city-level map for Bhopal, the existing illustrative studio city. The map and its separate Open in Google Maps link use the city from `config.js`. To use an actual office location, set a verified `mapQuery` and optionally `map` in `config.js`, and disable demo mode only when real contact details are ready. Google Maps requires an internet connection; the map is not evidence of an actual studio.
+For a live deployment, upload the complete project folder while keeping the file and asset paths unchanged.
+
+## Pages
+
+- `index.html` - Studio introduction and design values
+- `projects.html` - Filterable portfolio with project details
+- `services.html` - Services, studio approach and design process
+- `contact.html` - Enquiry form and location map
+
+## Project structure
+
+- `styles.css` - Shared typography, layout, colours and responsive styles
+- `script.js` - Navigation, project gallery, filters, contact actions and form behaviour
+- `config.js` - Studio contact details, map settings and enquiry endpoint
+- `assets/logo.svg` - AG Studio monogram
+- `assets/images/` - Hero and project photography
+
+## Customisation
+
+Update `config.js` before publishing with real studio details. Set `demoMode` to `false` only after verifying the phone number, email address, WhatsApp number, Instagram profile and map location.
+
+The enquiry form validates its fields and currently remains in demo mode by default. Demo submissions are not sent or saved. For live submissions, provide an HTTPS endpoint through `enquiryEndpoint` and confirm that the receiving service is able to accept JSON.
+
+Project cards in `projects.html` store their name, category, location, area, style, year and description as card data. Their associated image can be replaced in the `assets/images/` folder or in the project card markup.
+
+## Map
+
+The contact page uses Google Maps to show the configured city or address. In demo mode, the map is illustrative and should not be treated as a verified office location. Set `mapQuery` for a specific place or address and add an approved `map` link when real location details are available.
+
+An internet connection is required to display the map.
 
 ## Photography
-There are five primary stock image references (one home and four portfolio photos). No decorative stock images on Services/About or Contact. Photos load from `assets/images`, with secondary stock photo URLs as fallbacks. Images are reference imagery for fictional design concepts, not proof of completed work.
 
-Primary photo sources:
-- Hero: https://www.pexels.com/photo/modern-indian-living-room-with-sheesham-wood-accents-33559373/ (The Funiture Studio)
-- Aangan Residence: https://www.pexels.com/photo/luxurious-living-room-in-kashmir-home-interior-34623004/ (Imad Clicks)
-- Ivory Apartment: https://images.unsplash.com/photo-1600210492493-0946911123ea
-- Olive Room: https://images.unsplash.com/photo-1517248135467-4c7edcad34c4
+The website includes local project images and uses external fallback images where configured. Photography is reference material for the displayed design concepts and does not represent completed client work.
 
-Pexels and Unsplash license information: https://www.pexels.com/license/ and https://unsplash.com/license
+Image sources:
+
+- Hero: [Pexels](https://www.pexels.com/photo/modern-indian-living-room-with-sheesham-wood-accents-33559373/)
+- Aangan Residence: [Pexels](https://www.pexels.com/photo/luxurious-living-room-in-kashmir-home-interior-34623004/)
+- Ivory Apartment: [Unsplash](https://images.unsplash.com/photo-1600210492493-0946911123ea)
+- Olive Room: [Unsplash](https://images.unsplash.com/photo-1517248135467-4c7edcad34c4)
+
+Photography must be used according to the [Pexels license](https://www.pexels.com/license/) and [Unsplash license](https://unsplash.com/license).
